@@ -1,6 +1,6 @@
 # Home Assistant AlphaESS Wallbox
 
-[![Version](https://img.shields.io/badge/version-0.4.3-03a9f4.svg)](https://github.com/mapo-89/home-assistant-alphaess-wallbox/releases/tag/v0.4.3)
+[![Version](https://img.shields.io/badge/version-0.5.0-03a9f4.svg)](https://github.com/mapo-89/home-assistant-alphaess-wallbox/releases/tag/v0.5.0)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/mapo-89/home-assistant-alphaess-wallbox/blob/main/LICENSE)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-Custom%20Integration-41BDF5.svg?logo=homeassistant&logoColor=white)](https://www.home-assistant.io/)
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/)

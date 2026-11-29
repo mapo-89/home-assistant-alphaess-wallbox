@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+# 0.5.0
+
+## Added
+
+- Expose the maximum charging current per phase as a writable Home Assistant Number entity (6–16 A).
+- Expose the separate household current limit as a read-only attribute and verify charging-current changes with the AlphaESS API.
+
 # 0.4.3
 
 ## Added
